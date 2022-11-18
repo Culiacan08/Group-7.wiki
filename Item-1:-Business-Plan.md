@@ -1,4 +1,5 @@
 # A. Company Name 
+GameTech
 
 # B. Long-Term Vision Statement
 
@@ -17,17 +18,38 @@ How can we achieve an immersive player experience?
 
 
 # C. External Opportunities
-Co-marketing: Limitless Gaming can be paired well with VR gaming headsets and accessories. Limitless Gaming is in a partnership with PlayStation VR where our game Infested will be bundled together with Sony's headset and controllers. The partnership will allow buyers who are trying to save on money to have an affordable and convenient option that will save buyer's time in purchasing games separately. This will generate new customers for both companies as a bundle buying option is slightly cheaper than purchasing the items individually. Together, Limitless Gaming and PlayStation VR provide occasional promotional deals that will garner a lot of sales as wavering customers are more likely to purchase because of affordability and convenience. 
+Co-marketing: GameTech can be paired well with VR gaming headsets and accessories. GameTech is in talks of a partnership with PlayStation VR where our game Infested will be bundled together with Sony's headset and controllers. The partnership will allow buyers who are trying to save on money to have an affordable and convenient option that will save buyer's time in purchasing games separately. This will generate new customers for both companies as a bundle buying option is slightly cheaper than purchasing the items individually. Together, GameTech and PlayStation VR provide occasional promotional deals that will garner a lot of sales as wavering customers are more likely to purchase because of affordability and convenience. 
 
-https://www.playstation.com/en-us/ps-vr/
+Link to bundling opportunity: https://www.playstation.com/en-us/ps-vr/
 
-Funding Opportunities: The funding for Limitless Gaming comes from crowdfunding. Our company began its journey on a crowdfunding platform called Kickstarter. On this platform, we introduced the idea of our first VR game: Infested. Depending on pledge level, pledge donors benefitted from perks such as: early access to game, forum access, downloadable soundtrack, skins, and many more. Within one week, we were already gaining traction. From crowdfunding, we were able to fully fund our project. 
+Funding Opportunities: The funding for GameTech comes from crowdfunding. Our company began its journey on a crowdfunding platform called Kickstarter. On this platform, we introduced the idea of our first VR game: Infested. Depending on pledge level, pledge donors benefitted from perks such as: early access to game, forum access, downloadable soundtrack, skins, and many more. Within one week, we were already gaining traction. From crowdfunding, we were able to fully fund our project. 
 
-https://www.kickstarter.com/discover/advanced?term=virtual+reality&sort=magic&seed=2781347&page=1
+Link to crowdfunding website: https://www.kickstarter.com/discover/advanced?term=virtual+reality&sort=magic&seed=2781347&page=1
 
-Special Conferences: 
+Special Conferences: Our company will be presenting our product at the Immerse Global Summit on December 5-7, 2022. This summit is the ideal place to showcase our game as industry leading brands will be present. We will be able to demo our game to thousands of companies and attendees which will attract interest towards our product. The summit will also be a great opportunity to build networks and gain insight from top producing companies. We plan to use this summit as our stepping stone into the virtual reality world. 
+
+Link to summit: https://www.immerseglobalnetwork.com/
+
+Give aways, promotional deals, etc: To promote our product, we plan to use social media to our advantage. Social media is a big part of how products go viral as creators act like promotional salespeople. To gain attraction on our product, we plan to work with content creators and streamers by conducting sponsored streams. Sponsored streams on twitch will have twitch drops enabled that will grant viewers with in-game rewards for watching their streamer play the game. We could give content creators special promotional codes that buyers can use for a limited time. Utilizing free social media platforms like Tik Tok will allow us to demo our game to a wider audience, saving on marketing budget. We can also conduct giveaways on our social media platforms as a way to get more engagement to ultimately lead to more people seeing our product. 
+
+Platform for sponsored streams: https://www.twitch.tv/
+
 
 # D. Teams
+<img width="227" alt="Screen Shot 2022-11-18 at 2 31 01 PM" src="https://user-images.githubusercontent.com/113131933/202814064-dd76c4f3-e072-44d2-9c1d-4458917b8eb2.png">
+
+Joshua Beasley is a second year at Cal State East Bay pursuing in Computer Science as his current major. He is one of the founding members and CEO of his game company GameTech. Joshua is pursuing a bachelor’ degree for any major he decides to pursue. His role is to lead the company to success, such as having his team reach a certain goal to accomplish and develop new opportunities that brings the team together to be more successful. He is known for his hard working skills, quick decision making, and determination to handle difficult situations and tasks that come his way.
+
+<img width="264" alt="Screen Shot 2022-11-18 at 2 34 29 PM" src="https://user-images.githubusercontent.com/113131933/202814350-e9674076-11c8-454e-94d4-3407c5e1df68.png">
+
+Navneet Kaur is one of the founders of GameTech. She is also the lead programmer of GameTech as well as the Marketing Manager. Navneet is currently pursuing a degree in Computer Science at CSU East Bay. She was introduced to the gaming industry as an intern for Riot Gaming and gained experience in marketing by managing social media platforms for the company. Previously, she has worked on a variety of projects as a developer in tech start up company located in the Silicon Valley. 
+
+<img width="239" alt="Screen Shot 2022-11-18 at 2 31 49 PM" src="https://user-images.githubusercontent.com/113131933/202814121-0f41d7a5-db71-4eb9-8279-26fa9d07b5d0.png">
+
+Baldemar Calderon is a first year transfer at Cal State East Bay pursuing a career in Computer Science. He is also one of the founding members of GameTech and specializes in the Sales role. His role involves making sales as well as creating ways to boost sales. This could be finding ways to branch out and get more people to buy these products by getting new ideas or even making collaborations with celebrities or influencers that are well known.
+
+
+
 
 # E. Strategy
 
