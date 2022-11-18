@@ -4,5 +4,10 @@ For our company customer service is one of the most important things because our
 
 # Board
 
+Mark Zuckerberg 
+Currently the CEO and creator of Facebook and the Metaverse. Mark has plenty of experience with technology and as a businessman. Being the CEO of one of the only VR gaming sets and having experience in the VR specialty, Mark would be a great addition to the board for tips and innovative ideas.
+
 Andrew Bosworth
 Currently the Chief Technology Officer of the Metaverse. He has been working with Mark Zuckerberg since the start of Facebook and is very familiar with tech. Since the Metaverse is also based on virtual reality, Andrew would be a great addition to the board with his experience and familiarity to virtual reality. 
+
+
