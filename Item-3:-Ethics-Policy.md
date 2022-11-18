@@ -11,3 +11,4 @@ Andrew Bosworth
 Currently the Chief Technology Officer of the Metaverse. He has been working with Mark Zuckerberg since the start of Facebook and is very familiar with tech. Since the Metaverse is also based on virtual reality, Andrew would be a great addition to the board with his experience and familiarity to virtual reality. 
 
 
+Elon Musk is an entrepreneur and investor. He is known of being the founder, CEO, and chief engineer of SpaceX, as well as the angel investor, CEO, and product architect of Tesla. Elon started off as an early investor in the electric vehicle manufacture Tesla Motors for Telsa, in 2008. He also has help create Solarcity, a solar energy company acquired by Tesla and renamed it to Tesla Energy. Elon would be a great addition to add to the board because of his unique ability to think of possible ways to reform new opportunities for the virtual reality.
