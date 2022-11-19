@@ -5,9 +5,9 @@ Innovation fuels change. Taking risks and learning from our mistakes allow us to
  
 
 # B. Motivation
-We love creating a space where people are able to come together and create long lasting memories. We want to create VR games where we can extend reality and give gamers a place of escapism. We love being able to create games that can become a person's outlet to relieve stress.
+We love creating a space where people are able to come together and create long lasting memories. We want to be able to extend reality and give gamers a place of escapism. We love being able to use VR become a person's outlet to relieve stress.
 
-We fear that our VR games will not live up to expectations. We fear that we will not be able to provide an immersive experience, causing users to be disappointed in our games. We also fear that VR could be a fad that goes away, ultimately stripping us from the ability to make VR the future of the gaming industry. Hopefully we are heading towards the age of virtual reality, but these are threats we must take into account when it comes to our company. 
+We fear that our VR games and headset will not live up to expectations. We fear that we will not be able to provide an immersive experience, causing users to be disappointed in our products. We also fear that VR could be a fad that goes away, ultimately stripping us from the ability to make VR the future of the gaming industry. Hopefully we are heading towards the age of virtual reality, but these are threats we must take into account when it comes to our company. 
 
 
 # C. Summary of Company Culture
