@@ -8,10 +8,12 @@ The goal of this company is to redefine gaming by using cutting-edge technology 
 The idea of our gaming company came into fruition when a couple of friends grew bored of the current games on the market. We were tired of the industry releasing unfinished low quality video games that were designed to only generate profit and disregard player experience. We want to take gaming to the next level.  
 
 The purpose of our company is to pave the way for a better gaming experience. We value the idea that gamers should be able to engage 
-Our mission is to create VR games 
+Our mission is to create VR games that provide the best immersive experience
 
 Key Questions:
 How can we achieve an immersive player experience?
+
+How can we impact the future of virtual gaming?
 
 
 
@@ -53,7 +55,7 @@ Baldemar Calderon is a first year transfer at Cal State East Bay pursuing a care
 
 # E. Strategy
 
-**Objective One: **
+**Objective One:**
 
 Pre-Production Planning phase
 
