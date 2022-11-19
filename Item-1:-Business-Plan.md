@@ -53,5 +53,52 @@ Baldemar Calderon is a first year transfer at Cal State East Bay pursuing a care
 
 # E. Strategy
 
+Objective One: 
+
+Pre-Production Planning phase
+
+* Design the idea for the video game
+* Research game engines and choose 1 that fits best
+* Hire 40-50 programmers 
+
+
+Objective Two:
+
+Field Trials
+
+Testing
+* Beta test on intended audience using 100-150 testers
+* Listen to feedback and improve game by implementing 2-3 suggestions
+* Obtain a satisfactory rate of 85% overall  
+
+Objective Three:
+
+Release Game
+
+* Publish game on 3 platforms
+* Create a Website containing all information
+* Get 3,000 digital downloads of game
+* Get a 80% rating on across all platforms
+
+
+Object Four:
+Grow number of customers
+
+* Collab with 50 twitch streamers to promote game
+* Increasing our following on Twitter to 60,000 followers
+* Promote Game at 1 gaming summit
+* Increase our website traffic to 300,00 monthly visits
+
+
+
+Object Five:
+
+Become a reputable VR gaming company 
+
+* Increase our website traffic to 300,00 monthly visits
+* Have over 500,000 active payers per day
+ 
+
+
 # F. Slogan 
 Redefine Gaming 
