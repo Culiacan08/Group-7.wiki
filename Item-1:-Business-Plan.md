@@ -100,6 +100,7 @@ Become a reputable VR gaming company
 * Increase our website traffic to 300,00 monthly visits
 * Have over 500,000 active payers per day
  
-
+Our closest competitor will be the Oculus Quest 2/Metaverse. That is similar to our company because it is also a virtual reality gaming set. However our company will focus more on Graphics and Quality as well as Movement. The Oculus/ Metaverse is a great competitor
+and is relatively new as well. We can learn certain aspects of the metaverse and upgrade them on our devices. Even though we will be a new company, having a device with upgraded graphics and movement will really get the company attention and users as well. 
 # F. Slogan 
 Redefine Gaming 
