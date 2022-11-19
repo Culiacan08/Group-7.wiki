@@ -9,6 +9,5 @@ After finalizing the game, we will officially launch the game to the public, mon
 
 
 # B. Priorities
-Our main priority will be our Quality and features, this is a huge step in creating our final products because we need our users to enjoy our product. 
-We will do this by obtaining direct feedback from our beta testers. Our beta testers would be potential customers who are eager to try out the VR game and test the quality of our product. This focuses on us creating a quality product that has been tested by the targeted audience. 
+Our main priority will be our Quality and features, this is a huge step in creating our final products because we need our users to enjoy our product. Internal testing is great but it is not the best approach when it comes to quality assurance. Therefore, We will obtain direct feedback from our beta testers as they are more likely to provide new perspectives and see things we could not. Usability issues are more likely to be uncovered in beta testing where real users are able to simulate different gameplays. Our beta testers would be potential customers who are eager to try out the VR game and test the quality of our product. This focuses on us creating a quality product that has been tested by the targeted audience. 
 
