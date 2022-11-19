@@ -3,12 +3,12 @@ GameTech
 
 # B. Long-Term Vision Statement
 
-The goal of this company is to redefine gaming by using cutting-edge technology to provide an immersive experience and transcend reality. Our goal is to create VR games that will enhance player engagement by creating a fully immersive and enriching game environment.  
+The goal of this company is to redefine VR by using cutting-edge technology to provide an immersive experience and transcend reality. Our goal is to create VR games that will enhance player engagement by creating a fully immersive and enriching game environment.  
 
-The idea of our gaming company came into fruition when a couple of friends grew bored of the current games on the market. We were tired of the industry releasing unfinished low quality video games that were designed to only generate profit and disregard player experience. We want to take gaming to the next level.  
+The idea of our company came into fruition when a couple of friends grew bored of the current games on the market. We were tired of the industry releasing unfinished low quality video games that were designed to only generate profit and disregard player experience. We want to take gaming to the next level.  
 
 The purpose of our company is to pave the way for a better gaming experience. We value the idea that gamers should be able to engage 
-Our mission is to create VR games that provide the best immersive experience
+Our mission is to create VR games and headset that provide the best immersive experience
 
 Key Questions:
 
