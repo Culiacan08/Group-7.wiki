@@ -89,8 +89,6 @@ Grow number of customers
 * Collab with 50 twitch streamers to promote game
 * Increasing our following on Twitter to 60,000 followers
 * Promote Game at 1 gaming summit
-* Increase our website traffic to 300,00 monthly visits
-
 
 **Object Five:**
 
