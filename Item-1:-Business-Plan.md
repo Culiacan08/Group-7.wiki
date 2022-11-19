@@ -39,7 +39,7 @@ Platform for sponsored streams: https://www.twitch.tv/
 # D. Teams
 <img width="227" alt="Screen Shot 2022-11-18 at 2 31 01 PM" src="https://user-images.githubusercontent.com/113131933/202814064-dd76c4f3-e072-44d2-9c1d-4458917b8eb2.png">
 
-Joshua Beasley is a second year at Cal State East Bay pursuing in Computer Science as his current major. He is one of the founding members and CEO of his game company GameTech. Joshua is pursuing a bachelor’ degree for any major he decides to pursue. His role is to lead the company to success, such as having his team reach a certain goal to accomplish and develop new opportunities that brings the team together to be more successful. He is known for his hard working skills, quick decision making, and determination to handle difficult situations and tasks that come his way.
+Joshua Beasley is a second year at Cal State East Bay pursuing in Computer Science as his current major. He is one of the founding members and CEO of his game company GameTech. Joshua is pursuing a bachelor’s degree for any major he decides to pursue. His role is to lead the company to success, such as having his team reach a certain goal to accomplish and develop new opportunities that brings the team together to be more successful. He is known for his hard working skills, quick decision making, and determination to handle difficult situations and tasks that come his way.
 
 <img width="264" alt="Screen Shot 2022-11-18 at 2 34 29 PM" src="https://user-images.githubusercontent.com/113131933/202814350-e9674076-11c8-454e-94d4-3407c5e1df68.png">
 
@@ -89,6 +89,8 @@ Grow number of customers
 * Collab with 50 twitch streamers to promote game
 * Increasing our following on Twitter to 60,000 followers
 * Promote Game at 1 gaming summit
+* Increase our website traffic to 300,00 monthly visits
+
 
 **Object Five:**
 
