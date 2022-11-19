@@ -11,11 +11,10 @@ The purpose of our company is to pave the way for a better gaming experience. We
 Our mission is to create VR games that provide the best immersive experience
 
 Key Questions:
+
 How can we achieve an immersive player experience?
 
 How can we impact the future of virtual gaming?
-
-
 
 
 
